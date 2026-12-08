@@ -1,0 +1,27 @@
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# node
+node_modules/
+frontend/dist/
+
+# data and dumps that must not go to GitHub
+data/*.csv
+*.dump
+backups/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
